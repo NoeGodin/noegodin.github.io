@@ -1,6 +1,7 @@
 import type { LegalDocument } from "./legal/types";
 import { PIXEL_ARSENAL_TERMS } from "./legal/pixelArsenalTerms";
 import { PIXEL_ARSENAL_SUPPORT } from "./legal/pixelArsenalSupport";
+import { MINIMOI_PRIVACY } from "./legal/minimoiPrivacy";
 import { STUDIO_EMAIL } from "./studio";
 
 interface GameTheme {
@@ -366,6 +367,41 @@ const GAMES: readonly GameData[] = [
         },
       ],
     },
+  },
+  {
+    slug: "minimoi",
+    name: "MiniMoi",
+    tagline: "Ton mini-toi progresse avec toi",
+    description:
+      "MiniMoi, c'est un petit toi qui progresse en même temps que toi. Tu dors, il dort. Tu marches, il marche. Tu fais tes abdos, il montre sa tablette de chocolat. Chaque domaine de ta vie a son monde illustré, et chaque jour où tu fais ta part, tu colles une vignette dans ton album. Sans compte, sans pub : tout reste sur ton téléphone.",
+    features: [
+      "Un perso à ton image, un monde par domaine",
+      "Une vignette par jour : bronze, argent, or, arc-en-ciel",
+      "Sommeil, marche au podomètre, nutrition",
+      "Éloquence : virelangues, lecture à voix haute, impro",
+      "Muscu : plus de 150 exercices illustrés",
+      "Sans compte ni pub, tout reste sur ton téléphone",
+    ],
+    platforms: [
+      {
+        name: "android",
+        label: "Google Play",
+        url: "",
+      },
+    ],
+    status: "coming-soon",
+    privacyPath: "/privacy/minimoi",
+    gamePath: "/games/minimoi",
+    presentationImage: "/games/minimoi/presentation.png",
+    presentationFit: "contain",
+    presentationBackground: "#15143C",
+    iconImage: "/games/minimoi/icon.png",
+    theme: {
+      accent: "#4B45C6",
+      accentDim: "#ECEBFB",
+      accentInk: "#15143C",
+    },
+    privacyPolicy: MINIMOI_PRIVACY,
   },
   {
     slug: "wby",
